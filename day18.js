@@ -55,27 +55,27 @@
 // console.log(isAnagram("anagram","gramana"))
 
 
-function majorityElement(nums) {
+// function majorityElement(nums) {
 
-    let map = new Map();
+//     let map = new Map();
 
-    for (let i = 0; i < nums.length; i++) {
-        if (map.has(nums[i])) {
-            map.set(nums[i], map.get(nums[i]) + 1);
+//     for (let i = 0; i < nums.length; i++) {
+//         if (map.has(nums[i])) {
+//             map.set(nums[i], map.get(nums[i]) + 1);
             
 
-        }else {
-            map.set(nums[i], 1)
-        }if(map.get(nums[i])>nums.length/2){
-                return nums[i]
-            }
-    } 
-    // for(let j=0;j<nums.length;j++){
-    //     if(map.get(nums[j])>nums.length/2){
-    //         return nums[j]
-    //     }
+//         }else {
+//             map.set(nums[i], 1)
+//         }if(map.get(nums[i])>nums.length/2){
+//                 return nums[i]
+//             }
+//     } 
+//     // for(let j=0;j<nums.length;j++){
+//     //     if(map.get(nums[j])>nums.length/2){
+//     //         return nums[j]
+//     //     }
 
-    // }
+//     // }
 
-}
-console.log(majorityElement([1,2,2,2,2,2,3,3,3]))
+// }
+// console.log(majorityElement([1,2,2,2,2,2,3,3,3]))
